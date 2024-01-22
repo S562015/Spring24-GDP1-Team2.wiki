@@ -1,6 +1,6 @@
 
 |Date|Nagarjuna Reddy, Kunkala|Shiva Kumar Reddy, Bakkannagari| Sai Sumanth, Korada| Anusha, Gurijala | Akash, Bonthu | Dinesh, Racharla|
-
+|---|---|---|---|---|---|---|
 
 01/22/2024
 ----------
