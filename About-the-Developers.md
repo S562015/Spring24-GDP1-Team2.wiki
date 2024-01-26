@@ -1,0 +1,22 @@
+# About the Developers
+
+## __Shiva Kumar Reddy, Bakkannagari__
+
+## __Sai Sumanth, Korada__
+
+## __Anusha, Gurijala__
+
+## __Nagarjuna Reddy, Kunkala__
+Github Username: s562015
+
+Git Repository: https://github.com/S562015/Spring24-GDP1-Team2
+
+Strengths and Interests:
+- 6+ years of experience in Data Engineering.
+- Good at Java, Python.
+- Experience in developing ETL pipelines.
+- Experience in web applications development and Deployment.
+
+# __Akash, Bonthu__
+
+## __Dinesh, Racharla__
