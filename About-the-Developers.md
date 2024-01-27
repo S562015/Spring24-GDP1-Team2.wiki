@@ -17,6 +17,6 @@ Strengths and Interests:
 - Experience in developing ETL pipelines.
 - Experience in web applications development and Deployment.
 
-# __Akash, Bonthu__
+## __Akash, Bonthu__
 
 ## __Dinesh, Racharla__
