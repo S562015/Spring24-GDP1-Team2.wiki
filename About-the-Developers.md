@@ -54,3 +54,7 @@ Strengths and Interests:
 - Interested in creating Web applications.
 
 ## __Dinesh, Racharla__
+Strengths and Interests
+- patent publication on "waste Management"-Intellectual property rights (IPR) 
+- Final Participant Smart  Indian Hackathon
+ - Good Critical Design
