@@ -45,4 +45,12 @@ Strengths and Interests:
 
 ## __Akash, Bonthu__
 
+Git Repository: https://github.com/S562015/Spring24-GDP1-Team2
+
+Strengths and Interests: 
+- 2.5 Years experience as Salesforce Developer.
+- Experience in Apex, Javascript.
+- Good at Java, HTML, CSS.
+- Interested in creating Web applications.
+
 ## __Dinesh, Racharla__
