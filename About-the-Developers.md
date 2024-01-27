@@ -3,6 +3,16 @@
 ## __Shiva Kumar Reddy, Bakkannagari__
 
 ## __Sai Sumanth, Korada__
+Github Username : saisumanthkorada
+
+Git Repository :  https://github.com/S562015/Spring24-GDP1-Team2
+
+Strengths and Interests:
+- 1.8 years of experience in database administration.
+- Good at java, Python ,C.
+- Love to work on web applications.
+
+
 
 ## __Anusha, Gurijala__
 
