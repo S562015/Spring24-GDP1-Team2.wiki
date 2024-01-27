@@ -15,6 +15,13 @@ Strengths and Interests:
 
 
 ## __Anusha, Gurijala__
+GitHub username: AnushaGurijala1207
+
+Git Repository : https://github.com/S562015/Spring24-GDP1-Team2
+
+Strengths and Interests: 
+- Experienced Java developer.
+- Interested in problem solving and building Java web applications.
 
 ## __Nagarjuna Reddy, Kunkala__
 Github Username: s562015
