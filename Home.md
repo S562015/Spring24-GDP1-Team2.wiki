@@ -9,3 +9,5 @@ Welcome to the Spring24-GDP1-Team2 wiki!
 Problem Statement [Click here](https://github.com/S562015/Spring24-GDP1-Team2/wiki/Problem-Statement)
 
 About the Developer Team [Click Here](https://github.com/S562015/Spring24-GDP1-Team2/wiki/About-the-Developers)
+
+Functional Requirements for First Iteration [Requirements - Iteration 1](https://github.com/S562015/Spring24-GDP1-Team2/wiki/Functional-Requirements-(Iteration-1))
