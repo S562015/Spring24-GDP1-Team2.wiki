@@ -13,10 +13,11 @@
 4. Job Postings
     - Employer **MUST** be able to create job postings with clear job description.
 5. Job Search and Filters
-    - Aspirant **MUST** be able to filter the jobs based on skills, Salary etc.
+    - Application **MUST** provide comprehensive job search solution to the Aspirant and Aspirant search to the Employer, such that Aspirant **SHOULD**  be able to filter the jobs based on skills, Salary etc. and Employer **SHOULD** be able to search for Aspirants with matching profiles based on the job requirements.
+    - The Application **MUST** show the job suggestions to the Aspirants based on the search algorithm which uses multiple search criteria based on the preferences like Organization, Salary, Experience of Aspirant.
     - Aspirant **MUST** be able to search and Apply for Jobs.
 6. Application Submission
-    - Application UI **MUST** have all the required filters for filtering the jobs by Aspirant.
+    - Application UI **MUST** have all the required filters for filtering the jobs by Aspirant. and Application **MUST** be able to capture personalized user preferences such as Salary preferences, Organization preferences etc. 
     - Aspirant **MUST** be able to upload cover letter and Resume.
 7. Application Tracking
     - Aspirant **MUST** be able to track the status for all applied jobs.
