@@ -11,3 +11,5 @@ Problem Statement [Click here](https://github.com/S562015/Spring24-GDP1-Team2/wi
 About the Developer Team [Click Here](https://github.com/S562015/Spring24-GDP1-Team2/wiki/About-the-Developers)
 
 Functional Requirements for First Iteration [Requirements - Iteration 1](https://github.com/S562015/Spring24-GDP1-Team2/wiki/Functional-Requirements-(Iteration-1))
+
+List of proposed prototypes for First Iteration [proposed prototypes](https://github.com/S562015/Spring24-GDP1-Team2/wiki/List-of-Proposed-Prototypes)
