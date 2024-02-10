@@ -13,3 +13,5 @@ About the Developer Team [Click Here](https://github.com/S562015/Spring24-GDP1-T
 Functional Requirements for First Iteration [Requirements - Iteration 1](https://github.com/S562015/Spring24-GDP1-Team2/wiki/Functional-Requirements-(Iteration-1))
 
 List of proposed prototypes for First Iteration [proposed prototypes](https://github.com/S562015/Spring24-GDP1-Team2/wiki/List-of-Proposed-Prototypes)
+
+Use cases for First iteration [Use Cases](https://github.com/S562015/Spring24-GDP1-Team2/wiki/Use-Cases-(Iteration-1))
