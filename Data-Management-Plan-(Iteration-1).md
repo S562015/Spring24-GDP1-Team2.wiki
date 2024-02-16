@@ -10,34 +10,31 @@ they are:
 ## Aspirant
 This collection stores the personal information of the Aspirant like Name, Date of Birth, Highest Qualification, Address. and Education history as list of all attended schools with Name, Major, Start date, End date and Grade etc. This collection also stores the personal or Contact information like e-Mail id, Phone number, Skill set with level of proficiency. Finally It also stores the personalized preferences of the candidate like Expected Minimum and Maximum salaries, and preferred organizations etc.
 
-| Field                  | Type           | Description                                                      |
-| :--------------------- | :------------- | :--------------------------------------------------------------- |
-| FirstName              | String         | First Name of the Aspirant                                       |
-| LastName               | String         | Last Name of the Aspirant                                        |
-| DateOfBirth            | Date           | Date of Birth of the Aspirant                                    |
-| Qualification          | String         | Highest qualification of the Aspirant                            |
-| Address.Line1          | String         | Line 1 of Address                                                |
-| Address.Line2          | String         | Line 2 of Address                                                |
-| Address.City           | String         | City Name                                                        |
-| Address.State          | String         | State Name                                                       |
-| Address.ZIP            | String         | Zip code of the Aspirant                                         |
-| Education.SchoolName   | String         | School Name of the Aspirant                                      |
-| Education.Degree       | String         | Degree of the Aspirant (B.Tech, M.Tech, MS etc)                  |
-| Education.Major        | String         | Major of the Aspirant                                            |
-| Education.Grade        | String         | Grade of the Aspirant for the above major                        |
-| Education.From         | Date(MMM-yyyy) | State date of the Degree                                         |
-| Education.To           | Date(MMM-yyyy) | End date of the Degree                                           |
-| Skills.Skill           | String         | list of skills                                                   |
-| Skills.Level           | String         | level if the above skills. i.e., ["Expert", "Moderate", "Basic"] |
-| Email                  | String         | e-mail of the Aspirant                                           |
-| Phone                  | String         | Mobile number of the Aspirant                                    |
-| ApplicationDate        | Date           | Application submitted date. default to Current date.             |
-| ExpectedSalary.Minimum | Number         | Expected minimum salary of the Aspirant                          |
-| ExpectedSalary.Maximum | Number         | Expected Maximum salary of the Aspirant                          |
-| PreferredOrganizations | String         | List of preferred organizations of the Aspirant                  |
-
-
-
+| Field                  | Type           | IsRequired | Description                                                      |
+| :--------------------- | :------------- | :--------: | :--------------------------------------------------------------- |
+| FirstName              | String         |    Yes     | First Name of the Aspirant                                       |
+| LastName               | String         |    Yes     | Last Name of the Aspirant                                        |
+| DateOfBirth            | Date           |    Yes     | Date of Birth of the Aspirant                                    |
+| Qualification          | String         |    Yes     | Highest qualification of the Aspirant                            |
+| Address.Line1          | String         |    Yes     | Line 1 of Address                                                |
+| Address.Line2          | String         |  Optional  | Line 2 of Address                                                |
+| Address.City           | String         |    Yes     | City Name                                                        |
+| Address.State          | String         |    Yes     | State Name                                                       |
+| Address.ZIP            | String         |    Yes     | Zip code of the Aspirant                                         |
+| Education.SchoolName   | String         |    Yes     | School Name of the Aspirant                                      |
+| Education.Degree       | String         |    Yes     | Degree of the Aspirant (B.Tech, M.Tech, MS etc)                  |
+| Education.Major        | String         |    Yes     | Major of the Aspirant                                            |
+| Education.Grade        | String         |    Yes     | Grade of the Aspirant for the above major                        |
+| Education.From         | Date(MMM-yyyy) |    Yes     | State date of the Degree                                         |
+| Education.To           | Date(MMM-yyyy) |    Yes     | End date of the Degree                                           |
+| Skills.Skill           | String         |    Yes     | list of skills                                                   |
+| Skills.Level           | String         |    Yes     | level if the above skills. i.e., ["Expert", "Moderate", "Basic"] |
+| Email                  | String         |    Yes     | e-mail of the Aspirant                                           |
+| Phone                  | String         |    Yes     | Mobile number of the Aspirant                                    |
+| ApplicationDate        | Date           |    Yes     | Application submitted date. default to Current date.             |
+| ExpectedSalary.Minimum | Number         |  Optional  | Expected minimum salary of the Aspirant                          |
+| ExpectedSalary.Maximum | Number         |  Optional  | Expected Maximum salary of the Aspirant                          |
+| PreferredOrganizations | String         |  Optional  | List of preferred organizations of the Aspirant                  |
 
 
 ### Aspirant Schema
@@ -142,6 +139,13 @@ This collection stores the personal information of the Aspirant like Name, Date 
 
 ## Organization
 
+| Field             | Type   | Is Required | Description                   |
+| :---------------- | :----- | :---------: | :---------------------------- |
+| Organization Name | String |     Yes     | Name of the Organization      |
+| Location          | String |     Yes     | Last Name of the Aspirant     |
+| Description       | Date   |     No      | Date of Birth of the Aspirant |
+
+
 ### Organization Schema
 ```BSON
 {
@@ -160,6 +164,18 @@ This collection stores the personal information of the Aspirant like Name, Date 
 ```
 
 ## Employer
+
+| Field          | Type   | IsRequired | Description                                                                                |
+| :------------- | :----- | :--------: | :----------------------------------------------------------------------------------------- |
+| _Id            | String |    Yes     | Id auto generated by MongoDB for Employer                                                  |
+| organizationId | String |    Yes     | Id generated by MongoDB for the Organization in Organization Collection(Organization.\_Id) |
+| FirstName      | String |    Yes     | First Name of the Employer                                                                 |
+| LastName       | String |    Yes     | Last Name of the Employer                                                                  |
+| Email          | Date   |    Yes     | e-Mail id of the Employer                                                                  |
+| UserName       | String |    Yes     | Username of the Employer                                                                   |
+| Password       | String |    Yes     | Encrypted Password of the Employer                                                         |
+| Role           | String |    Yes     | Role of the Employer                                                                       |
+
 
 ### Employer Schema
 ```BSON
