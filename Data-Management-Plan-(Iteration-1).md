@@ -8,6 +8,8 @@ they are:
 - Application : This collection is for storing the information of Job applications applied by a Aspirant. one document can store information of one Job applied by one Aspirant.
 
 ## Aspirant
+At the time of registration, Application collects the following information of the Aspirant, along with that it also sets an authentication with firebase.
+
 This collection stores the personal information of the Aspirant like Name, Date of Birth, Highest Qualification, Address. and Education history as list of all attended schools with Name, Major, Start date, End date and Grade etc. This collection also stores the personal or Contact information like e-Mail id, Phone number, Skill set with level of proficiency. Finally It also stores the personalized preferences of the candidate like Expected Minimum and Maximum salaries, and preferred organizations etc.
 
 | Field                  | Type           | IsRequired | Description                                                      |
@@ -32,8 +34,10 @@ This collection stores the personal information of the Aspirant like Name, Date 
 | Skills.Level           | String         |    Yes     | level of the above skills. i.e., ["Expert", "Moderate", "Basic"] |
 | Email                  | String         |    Yes     | e-mail of the Aspirant                                           |
 | Phone                  | String         |    Yes     | Mobile number of the Aspirant                                    |
-| ApplicationDate        | Date           |    Yes     | Application submitted date. default to Current date.             |
+| RegisteredDate         | Date           |    Yes     | Application submitted date. default to Current date.             |
 | ExpectedSalary.Minimum | Number         |  Optional  | Expected minimum salary of the Aspirant                          |
+| UserName               | String         |    Yes     | Username of the Aspirant                                         |
+| Password               | String         |    Yes     | Encrypted Password of the Aspirant                               |
 | ExpectedSalary.Maximum | Number         |  Optional  | Expected Maximum salary of the Aspirant                          |
 | PreferredOrganizations | String         |  Optional  | List of preferred organizations of the Aspirant                  |
 
@@ -118,7 +122,15 @@ This collection stores the personal information of the Aspirant like Name, Date 
   phone: {
     type: String,
   },
-  applicationDate: {
+  userName:{
+      type: String,
+      Required: true,
+  },
+  password:{
+      type: String,
+      Required: true,
+  },
+  registeredDate: {
     type: Date,
     default: Date.now,
   },
