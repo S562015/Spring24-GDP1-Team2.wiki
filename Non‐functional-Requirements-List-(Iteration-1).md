@@ -25,7 +25,7 @@ Example:
 
 ## NFR #4: Prevention of SQL Injection Attacks
 
-Mitigates the risk of SQL Injection attacks by implementing functionality, including the whitelisting of API URLs for enhanced system security.
+Mitigates the risk of SQL Injection attacks by whitelisting of API URLs for enhanced system security.
 
 Example:
 * SQL Injection prevention measures will be implemented, incorporating whitelisting of API URLs.
