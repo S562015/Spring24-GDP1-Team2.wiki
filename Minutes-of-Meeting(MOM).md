@@ -32,19 +32,3 @@ Minutes submitted by: Nagarjuna Reddy, Kunkala
 
 
 ---
-Week-02
-
-Jan 29 - Feb 02:
-### Present:
-
-### Absent:
-
-## Meeting Agenda:
-
-## Questions and Answers
-
-## Action Items
-
-Next Meeting date:
-
-Minutes submitted by: 
