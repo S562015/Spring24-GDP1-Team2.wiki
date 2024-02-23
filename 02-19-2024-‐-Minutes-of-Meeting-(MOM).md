@@ -1,6 +1,3 @@
-# Meeting-02
-
-Feb 19 - Feb 23:
 ## MOM 02/19/2024
 ### Present:
 - Nagarjuna Reddy, Kunkala
