@@ -295,3 +295,26 @@ This collection records the information of the Job applications applied by the A
   }
 }
 ```
+
+# Data Security
+Using MongoDB for storing data, which is cloud database and available 24/7. Data security is one of the main parts for any application. MongoDB is providing Ip whitelisting feature, by using this feature we can restrict the access to authorized clients. on top of this we have added Firebase for additional security, this authenticates the users (Aspirants and Employers) every time they login.
+
+we have added additional security by whitelisting the API URLs in node, so that only requests from the authorized systems are processed at database.
+
+# Mapping of Functional Requirements
+## User Registration
+- Aspirants and Employers personal information and preferences are being collected at the time of registration and stores in Database.
+- This information will be stored in Aspirant, Organization and Employer collections respectively.
+## User Login
+- Aspirants and Employers will be authenticated with Username and Password every time they login into application.
+- Firebase will take care of the authentications.
+## Job Posting
+- Employers can post the Jobs with clear requirements and Job description after their successful login.
+- This information will be stored in Jobs collection.
+## Application Submission
+- Aspirants, after their successful login, they can search and apply for suitable jobs. they can apply for as many jobs they want.
+- This information will be stored in Application collection.
+## Tracking
+- Aspirants can track their submitted applications individually.
+- Employers can shortlist the Aspirants from received applications.
+
