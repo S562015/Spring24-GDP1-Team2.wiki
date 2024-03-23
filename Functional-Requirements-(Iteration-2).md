@@ -22,5 +22,6 @@
 7. Application Tracking
     - Aspirant **MUST** be able to track the status for all applied jobs.
     - Employer **SHOULD** be able to filter all applications related to a post and shortlist the candidates.
-
+8. Resume Uploads
+    - Aspirant **SHOULD** be able to upload the Resume.
 
