@@ -55,7 +55,7 @@ Strengths and Interests:
 
 ## __Dinesh, Racharla__
 Git Repository: https://github.com/S562015/Spring24-GDP1-Team2
-Strengths and Interests
+-Strengths and Interests
 - patent publication on "waste Management"-Intellectual property rights (IPR) 
 - Final Participant Smart  Indian Hackathon
  - Good Critical Design
