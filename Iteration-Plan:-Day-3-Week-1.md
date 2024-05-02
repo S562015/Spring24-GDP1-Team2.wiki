@@ -4,22 +4,23 @@
 
 | Task                   | Progress                                                                                                               |
 | ---------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Login and Registration | Login part completed for both Employer and Aspirant. Feature to store registration data to the database is in progress |
+| Login and Registration | Login part completed for both Employer and Aspirant. Feature to store registration data in the database is in progress |
 | Jobpost and Database   | UI for Job post, and minor changes to data model completed and Integration is in progress                              |
 
 2. Which tasks from the previous iteration plan will you move to this current plan?
 
-Ans. The tasks shown in above table that are in progress are moved from previous iteration to current.
+Ans. The tasks shown in the above table that are in progress are moved from the previous iteration to the current one.
 
 3. An assignment of tasks to each group member
 
-| Student                  | Task                   | Verification |
-| ------------------------ | ---------------------- | ------------ |
-| Shiva Kumar Reddy        | Login and Registration |              |
-| Nagarjuna Reddy, Kunkala | Job post and Database  |              |
-| Sai Sumanth, Korada      | Job Search             |              |
-| Anusha, Gurijala         | Application Tracking   |              |
-| Akash, Bonthu            | Resume Upload          |              |
-| Dinesh, Racharla         | Application Submission |              |
+| Student                        | Task                                                                                                                     | Verification                                                                                                                                           |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Shiva Kumar Reddy Bakkannagari | 1. Complete storing the login information to MongoDB.<br> 2. Complete fetching the profile information and displaying it | 1. Demonstration of the profile information on the profile page. <br> 2. Unit tests for controller methods.<br> 3. Unit tests for fetching the information |
+| Nagarjuna Reddy, Kunkala       | Job post and related changes                                                                                             | Demonstration of job post page from employer login                                                                                                     |
+| Sai Sumanth, Korada            | Complete Job search advance options to filter jobs                                                                       | 1. Demonstration of job Search option. <br> 2. Unit test case for search filter options                                                                 |
+| Anusha, Gurijala               | Complete UI section to display tracking status.                                                                          | Demonstration of tracking Status                                                                                                                       |
+| Akash, Bonthu                  | Complete UI section to Resume upload field.                                                                              | Demonstration of resume upload field in profile page.                                                                                                  |
+| Dinesh, Racharla               | Complete the UI part for displaying the form to apply.                                                          | 1. Demonstration of the UI part in Aspirant account <br> 2. Write Unit test for form.                                                                   |
+
 
 4. A concrete plan for demonstrating that every task has been completed.
