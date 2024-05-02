@@ -24,3 +24,5 @@ Ans. The tasks shown in the above table that are in progress are moved from the 
 
 
 4. A concrete plan for demonstrating that every task has been completed.
+
+Following the completion of individual tasks by team members, we engage in a review process to assess the alignment of each task with our functional requirements and to ensure the efficiency of each implemented feature. Testing of the features implemented during each iteration is conducted to verify their functionality, and subsequent discussions are held to evaluate client satisfaction with the implemented features. This comprehensive approach enables us to identify any discrepancies early on, address them promptly, and deliver solutions that meet both internal standards and client expectations. It fosters a culture of continuous improvement and ensures that our projects are executed to the highest standard.
