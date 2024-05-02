@@ -13,11 +13,12 @@
 Client Interaction  Meeting - Functional Requirements and their progress.
 
 ## Questions and Answers
-1. 
+1. How many features completed so far?
+Ans. Three features namely Employer login and Registration, Aspirant login and Registration, job Search and filter completed so far.
 
 ## Action Items
-- Work towards creating a presentable demo application with client requirements.
-- All Team members must add their contribution to the project.
+- Split Aspirant registration into two parts, as login and Registration.
+- Complete as many features as possible for the first demo.
 
 Next Meeting date: 05/13/2024 (Monday)
 
