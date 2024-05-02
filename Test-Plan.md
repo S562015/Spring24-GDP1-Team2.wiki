@@ -52,17 +52,16 @@ When you have completed this table, delete this paragraph.
 
 ### Approach
 
+*Manual Testing
+*Automation Testing
+
 #### Tools
 
-* List
-* your
-* tools
-* here (with links if necessary)
+*Selenium 
 
 #### Methods
 
-* Unit testing (which tools)
-* Other kinds of testing
+* Unit testing 
 
 ### Test Deliverables
 
