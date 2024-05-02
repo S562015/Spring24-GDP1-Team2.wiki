@@ -13,6 +13,7 @@
 The purpose of this test plan document is to outline the strategy and approach for testing the TalentHunt job search application. It serves as a comprehensive guide for the testing process, detailing the objectives, scope, resources, and methodologies to be employed throughout the testing phases. By documenting the test plan, all stakeholders involved in the project, including developers, testers, project managers, and clients, gain clarity on the testing objectives and procedures.
 
 **Summary of the Goals of the Test Plan:**
+
 The primary goals of the test plan for the TalentHunt job search application are as follows:
 
 1. To ensure the functionality and usability of all features and components of the application.
