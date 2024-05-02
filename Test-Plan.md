@@ -22,6 +22,16 @@ The primary goals of the test plan for the TalentHunt job search application are
 4. To assess the security and integrity of the application's data and infrastructure.
 5. To provide confidence to stakeholders regarding the application's readiness for deployment and use.
 
+**Constraints:**
+
+While conducting testing for the TalentHunt application, the following constraints should be taken into consideration:
+
+*Time constraints:* Testing activities must be completed within a specified timeframe to align with project deadlines and release schedules.
+
+*Scope constraints:* The scope of testing may be limited by factors such as available features, integration dependencies, and compatibility requirements with external systems.
+
+*Regulatory constraints:* Compliance with relevant regulations and standards, such as data privacy laws and industry-specific guidelines, may impose constraints on testing activities and methodologies.
+
 ### References
 
 * [Project description/summary/charter](https://github.com/S562015/Spring24-GDP1-Team2/wiki/Project-Charter)
