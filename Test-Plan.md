@@ -41,55 +41,47 @@ While conducting testing for the TalentHunt application, the following constrain
 
 #### To be tested
 
-The data in this table is for a fictional project; replace it with stuff from yours! 
-For the feature description, think more at the level of a use case/user story.
-A functional requirement may be associated with more than one feature!
-Delete this paragraph after you have filled this table in
+| Feature description   | List of functional requirements |
+| --------------------- | ------------------------------- |
+| Aspirant Login        | FR 1.1, 1.2                     |
+| Employer Login        | FR 2.1, 2.2                     |
 
-| Feature description | List of functional requirements | 
-| ------------------- | ------------------------------- |
-| Login | FR 1.1, 1.2, 2.1, 3.2 |
+
 
 #### Not to be tested
 
-There should be very few (if anything) in this table.  
-This is reserved for things that cannot be tested for some reason. 
-When you have completed this table, delete this paragraph.
+| Feature description  | List of functional requirements | Rationale                                                         |
+| -------------------- | ------------------------------- | ----------------------------------------------------------------- |
+| Application Tracking | FR 7.1                          | Cannot be automatically verified, need manual testing             |
+| Resume upload        | FR 8.1                          | file Cannot be uploaded automatically, requires user verification |
 
-| Feature description | List of functional requirements | Rationale |
-| ------------------- | ------------------------------- | --------- |
-| Color of object in rendered picture is correct | FR 6.8 | Cannot be automatically verified; requires user verification |
 
 ### Approach
 
-*Manual Testing
-*Automation Testing
+* Manual Testing
+* Automation Testing
 
 #### Tools
 
-*Selenium 
+* Selenium Automation
 
-#### Methods
 
-* Unit testing 
+#### Aspirant Login
+
+| Requirement | Test Case Description | Test Type     | Person Responsible | Completed |
+| ----------- | --------------------- | ------------- | ------------------ | --------- |
+| FR 1.1      | Aspirant Registration | Unit          |                    |           |
+| FR 1.1      | Aspirant Registration | UI (selenium) |                    |           |
+| FR 1.2      | Aspirant Login        | Unit          |                    |           |
+| FR 1.2      | Aspirant Login        | UI (selenium) |                    |           |
+
+#### Employer Login
+
+| Requirement | Test Case Description | Test Type     | Person Responsible | Completed |
+| ----------- | --------------------- | ------------- | ------------------ | --------- |
+| FR 2.1      | Employer Registration | Unit          |                    |           |
+| FR 2.1      | Employer Registration | UI (selenium) |                    |           |
+| FR 2.2      | Employer Login        | Unit          |                    |           |
+| FR 2.2      | Employer Login        | UI (selenium) |                    |           |
 
 ### Test Deliverables
-
-For this, you may group things by functional requirements or features; whichever is the most logical for you.
-You do not need to fill out who is responsible for each test at this time.  
-As you complete a test (either unit or not), include a link to the test file that 
-
-#### Login
-
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-| ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 1.1      | System authenticates correct credentials | Unit | | |
-| FR 1.1      | System authenticates correct credentials | UI (selenium) | | |
-| FR 1.2      | System rejects incorrect password | Unit | | |
-| FR 1.2      | UI feedback when  | UI (selenium) | | |
-
-#### Another feature
-
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-| ----------- | --------------------- | --------- | ------------------ | --------- |
-| | | | | |
