@@ -10,14 +10,14 @@ Ans. No task is moved to current plan, as all tasks assigned till now are comple
 
 **3. An assignment of tasks to each group member**
 
-| Student                        | Task                                                                                                                     | Verification                                                                                                                                           |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Shiva Kumar Reddy Bakkannagari | 1. Complete storing the login information to MongoDB.<br> 2. Complete fetching the profile information and displaying it | 1. Demonstration of the profile information on the profile page. <br> 2. Unit tests for controller methods.<br> 3. Unit tests for fetching the information |
-| Nagarjuna Reddy, Kunkala       | Job post and related changes                                                                                             | Demonstration of job post page from employer login                                                                                                     |
-| Sai Sumanth, Korada            | Complete Job search advance options to filter jobs                                                                       | 1. Demonstration of job Search option. <br> 2. Unit test case for search filter options                                                                 |
-| Anusha, Gurijala               | Complete UI section to display tracking status.                                                                          | Demonstration of tracking Status                                                                                                                       |
-| Akash, Bonthu                  | Complete UI section to Resume upload field.                                                                              | Demonstration of resume upload field in profile page.                                                                                                  |
-| Dinesh, Racharla               | Complete the UI part for displaying the form to apply.                                                          | 1. Demonstration of the UI part in Aspirant account <br> 2. Write Unit test for form.                                                                   |
+| Student                        | Task                                                                                        | Verification                                                                                        |
+| ------------------------------ | ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Shiva Kumar Reddy Bakkannagari | 1. Update profile page with resume upload                                                   | 1. Demonstration of the user profile with resume upload. <br> 2. Unit tests for controller methods. |
+| Nagarjuna Reddy, Kunkala       | 1. Update Jobpost page with new fields. <br> 2. Update Model and controller for new fields. | Write unit tests for Controller                                                                     |
+| Sai Sumanth, Korada            | Update search filter logic in controller                                                    | Write unit test cases for search function                                                           |
+| Anusha, Gurijala               | Update model and controller for application tracking.                                       | write test cases for tracking Status                                                                |
+| Akash, Bonthu                  | Update model and controller for Resume upload.                                              | Test for resume uploads.                                                                            |
+| Dinesh, Racharla               | Update model and controller for the Application form.                                       | 1. Demonstration of the Application form <br> 2. Write Unit test for Job application.               |
 
 
 **4. A concrete plan for demonstrating that every task has been completed.**
