@@ -15,8 +15,8 @@ Ans. No task is moved to current plan, as all tasks assigned till now are comple
 | Shiva Kumar Reddy Bakkannagari | 1. Update profile page with resume upload                                                   | 1. Demonstration of the user profile with resume upload. <br> 2. Unit tests for controller methods. |
 | Nagarjuna Reddy, Kunkala       | 1. Update Jobpost page with new fields. <br> 2. Update Model and controller for new fields. | Write unit tests for Controller                                                                     |
 | Sai Sumanth, Korada            | Update search filter logic in controller                                                    | Write unit test cases for search function                                                           |
-| Anusha, Gurijala               | Update model and controller for application tracking.                                       | write test cases for tracking Status                                                                |
-| Akash, Bonthu                  | Update model and controller for Resume upload.                                              | Test for resume uploads.                                                                            |
+| Anusha, Gurijala               | Update model and controller for application tracking.                                       | write test cases for tracking Status in controller                                                               |
+| Akash, Bonthu                  | Update model and controller for Resume upload.                                              | write test cases for resume uploads in controller.                                                                            |
 | Dinesh, Racharla               | Update model and controller for the Application form.                                       | 1. Demonstration of the Application form <br> 2. Write Unit test for Job application.               |
 
 
