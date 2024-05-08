@@ -15,7 +15,7 @@ Ans. No task is moved to current plan, as all tasks assigned till now are comple
 | Shiva Kumar Reddy Bakkannagari | Bug fixes in Employer login                       | Demonstration of Employer login                                 |
 | Nagarjuna Reddy, Kunkala       | Integrate Job Post form with application          | Demonstration of Job Post form                                  |
 | Sai Sumanth, Korada            | Update API methods with filter logic              | Demonstration of working filters                                |
-| Anusha, Gurijala               | Application tracking integration with application | demonstration of application tracking                           |
+| Anusha, Gurijala               | Application tracking integration with Aspirant dashboard | demonstration of application tracking                           |
 | Akash, Bonthu                  | fix issues with resume storage location           | Demonstration of Resume uploads from Aspirant registration form |
 | Dinesh, Racharla               | Add CSS and Bootstrap for Job application tiles   | Demonstration of Job application tiles                          |
 
