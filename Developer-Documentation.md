@@ -53,28 +53,28 @@ Open the repository in VS Code for more readability (Optional)
 **Step 3:**  
 VS Code  or Command Prompt
 - Open a terminal and set path to `server`.
-```
-> cd server
+```cmd
+cd server
 ```
 - Install dependencies.
-```
-> npm install
+```cmd
+npm install
 ```
 - Start the server
-```
-> npm start
+```cmd
+npm start
 ```
 - server will start at port 8000.
 - Open another terminal and set path to `talenthunt`.
-```
-> cd talenthunt
+```cmd
+cd talenthunt
 ```
 - Install dependencies.
-```
-> npm install
+```cmd
+npm install
 ```
 - Start the application
-```
-> npm start
+```cmd
+npm start
 ```
 - Application will start at port 3000 and redirects to default web application like Google Chrome or Microsoft Edge.
