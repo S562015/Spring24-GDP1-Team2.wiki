@@ -10,14 +10,14 @@ Ans. No task is moved to current plan, as all tasks assigned till now are comple
 
 **3. An assignment of tasks to each group member**
 
-| Student                        | Task                                                                                        | Verification                                                                                        |
-| ------------------------------ | ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| Shiva Kumar Reddy Bakkannagari | 1. Update profile page with resume upload                                                   | 1. Demonstration of the user profile with resume upload. <br> 2. Unit tests for controller methods. |
-| Nagarjuna Reddy, Kunkala       | 1. Update Jobpost page with new fields. <br> 2. Update Model and controller for new fields. | Write unit tests for Controller                                                                     |
-| Sai Sumanth, Korada            | Update search filter logic in controller                                                    | Write unit test cases for search function                                                           |
-| Anusha, Gurijala               | Update model and controller for application tracking.                                       | write test cases for tracking Status in controller                                                               |
-| Akash, Bonthu                  | Update model and controller for Resume upload.                                              | write test cases for resume uploads in controller.                                                                            |
-| Dinesh, Racharla               | Update model and controller for the Application form.                                       | 1. Demonstration of the Application form <br> 2. Write Unit test for Job application.               |
+| Student                        | Task                                              | Verification                                                    |
+| ------------------------------ | ------------------------------------------------- | --------------------------------------------------------------- |
+| Shiva Kumar Reddy Bakkannagari | Bug fixes in Employer login                       | Demonstration of Employer login                                 |
+| Nagarjuna Reddy, Kunkala       | Integrate Job Post form with application          | Demonstration of Job Post form                                  |
+| Sai Sumanth, Korada            | Update API methods with filter logic              | Demonstration of working filters                                |
+| Anusha, Gurijala               | Application tracking integration with application | demonstration of application tracking                           |
+| Akash, Bonthu                  | fix issues with resume storage location           | Demonstration of Resume uploads from Aspirant registration form |
+| Dinesh, Racharla               | Add CSS and Bootstrap for Job application tiles   | Demonstration of Job application tiles                          |
 
 
 **4. A concrete plan for demonstrating that every task has been completed.**
