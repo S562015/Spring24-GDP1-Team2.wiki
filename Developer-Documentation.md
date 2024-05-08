@@ -65,7 +65,7 @@ VS Code  or Command Prompt
 > npm start
 ```
 - server will start at port 8000.
-- Open another terminal and set poath to `talenthunt`.
+- Open another terminal and set path to `talenthunt`.
 ```
 > cd talenthunt
 ```
