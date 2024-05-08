@@ -17,7 +17,7 @@ Ans. No task is moved to current plan, as all tasks assigned till now are comple
 | Sai Sumanth, Korada            | Update API methods with filter logic              | Demonstration of working filters                                |
 | Anusha, Gurijala               | Application tracking integration with Aspirant dashboard | demonstration of application tracking                           |
 | Akash, Bonthu                  | fix issues with resume storage location           | Demonstration of Resume uploads from Aspirant registration form |
-| Dinesh, Racharla               | Add CSS and Bootstrap for Job application tiles   | Demonstration of Job application tiles                          |
+| Dinesh, Racharla               | Add responsive design to the application tiles   | Demonstration of Job application tiles                          |
 
 
 **4. A concrete plan for demonstrating that every task has been completed.**
