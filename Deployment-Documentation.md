@@ -1,7 +1,7 @@
 # Deployment Documentation
 
 ## What are the requirements for deploying your code?  
-The major requirements for deploying the code are:
+The requirements for deploying the code are:
 1. Database (MongoDB)
 2. Code from Git
 3. Backend Server (Node)
