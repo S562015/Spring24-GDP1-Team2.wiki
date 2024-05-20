@@ -4,12 +4,25 @@
 1. Login page for Aspirant.
     - Aspirant **SHOULD** be able to create an account. [TestCases](https://github.com/saisumanthkorada/GdpAutomate/blob/main/src/gdpTest/AutoTesting.java)
 
+2. Login page for Employer.
+    - Employer **SHOULD** be able to create an account. [TestCases](https://github.com/saisumanthkorada/GdpAutomate/blob/main/src/gdpTest/AutoTesting2.java)
+
+3. Database
+    - Collections **MUST** be created for Aspirant, Organization, Employer, Jobs, Application.
+    - Database **MUST** be accessible to the application for CURD operations.  (***Completed but manually as it will be checked in MongoDB)
+
+
+
 
 ## Completed(Has tests but needs more tests or fixes)  
 
 ## Completed(Untestable)  
 1. Login page for Aspirant.
     - Password **MUST** be stored in encrypted format.
+2. Login page for Employer.
+    - Password **MUST** be stored in encrypted format.
+
+
 
 ## Completed(Untested)  
 
@@ -19,13 +32,8 @@
 
 
 
-2. Login page for Employer.
-    - Employer **SHOULD** be able to create an account.
-    - Password **MUST** be stored in encrypted format.
-    - All available Organization names **MUST** be shown in dropdown while creating an Employer account.
-3. Database
-    - Collections **MUST** be created for Aspirant, Organization, Employer, Jobs, Application.
-    - Database **MUST** be accessible to the application for CURD operations.
+
+
 4. Job Postings
     - Employer **MUST** be able to create job postings with clear job description.
 5. Job Search and Filters
