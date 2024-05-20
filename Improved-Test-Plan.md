@@ -45,11 +45,12 @@
 
 | Step # | Step Details                        | Expected Results                                                                      | Actual Results                                                                       | Pass / Fail / Not executed / Suspended |
 | ------ | ----------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
-| 1      | Employer login into the website              |                                                           | Login page is opened                                                                 | Pass                                   |
-| 2      | Selecting employer tab              | Employer login tab should be opened                                                   | Employer login tab is opened                                                         | Pass                                   |
-| 3      | Accessing the employer login fields | Employer should able to fill with their email and password in their respective fields | Employer could able to fill with their email and password in their respective fields | Pass                                   |
-| 4      | Login Button                        | Employer should able to click on login button                                         | Employer could able to click on login button                                         | Pass                                   |
-| 5      | Landing Page                        | After clicking employer should able to view employer home page                        | After clicking employer should able to view employer home page                       | Pass                                   |
+| 1      | Employer login into the website              |  Login page should be opened                                                          | Login page is opened                                                                 | Pass                                   |
+| 2      | Click on get started               | Should able to click on get started                                                    | Could able to click on get started                                                          | Pass                                   |
+| 3      | Job post page  | Should able to view job post page | Could able to view jobpost page  | Pass                                   |
+| 4      | Fill form                         | Should able to fill form                                          | Employer could able to fill the form                                         | Pass                                   |
+| 5      | Post a job                       | Should able to click on post job                         | Could able to click on post job                        | Pass                                   |
+| 6      | Posted job                        | Should able to see posted job on home page after redirecting                         | Could able to see posted job on home page after redirecting                       | Pass                                   |
 
 
 ## Error cases  
