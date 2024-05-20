@@ -1,10 +1,15 @@
 # Burndown Checklist
 
 ## Completed(Completely tested and working)  
+1. Login page for Aspirant.
+    - Aspirant **SHOULD** be able to create an account. [TestCases](https://github.com/saisumanthkorada/GdpAutomate/blob/main/src/gdpTest/AutoTesting.java)
+
 
 ## Completed(Has tests but needs more tests or fixes)  
 
 ## Completed(Untestable)  
+1. Login page for Aspirant.
+    - Password **MUST** be stored in encrypted format.
 
 ## Completed(Untested)  
 
@@ -13,9 +18,7 @@
 
 
 
-1. Login page for Aspirant.
-    - Aspirant **SHOULD** be able to create an account.
-    - Password **MUST** be stored in encrypted format.
+
 2. Login page for Employer.
     - Employer **SHOULD** be able to create an account.
     - Password **MUST** be stored in encrypted format.
