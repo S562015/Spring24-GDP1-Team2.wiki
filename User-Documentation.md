@@ -7,7 +7,7 @@ Interactions:
 
 Aspirant click on register button.
 System ask for personal information like email,  password, Name, Qualification, Education details etc.
-![](![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/ScreenShots/1.1.png))
+![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/1.1.png)
 System checks for any existing accounts with given email , if not find in the system it will create an account for the Aspirant.
 It also collects the Aspirant preferences like Expected salary, Preferred organizations etc.
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/ScreenShots/1.2.png)
