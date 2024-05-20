@@ -45,12 +45,22 @@
 
 | Step # | Step Details                        | Expected Results                                                                      | Actual Results                                                                       | Pass / Fail / Not executed / Suspended |
 | ------ | ----------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
-| 1      | Employer login into the website              |  Login page should be opened                                                          | Login page is opened                                                                 | Pass                                   |
+| 1      | Employer login into the website              |  Home page should be opened                                                          | Home page is opened                                                                 | Pass                                   |
 | 2      | Click on get started               | Should able to click on get started                                                    | Could able to click on get started                                                          | Pass                                   |
 | 3      | Job post page  | Should able to view job post page | Could able to view jobpost page  | Pass                                   |
 | 4      | Fill form                         | Should able to fill form                                          | Employer could able to fill the form                                         | Pass                                   |
 | 5      | Post a job                       | Should able to click on post job                         | Could able to click on post job                        | Pass                                   |
 | 6      | Posted job                        | Should able to see posted job on home page after redirecting                         | Could able to see posted job on home page after redirecting                       | Pass                                   |
+
+| Step # | Step Details                        | Expected Results                                                                      | Actual Results                                                                       | Pass / Fail / Not executed / Suspended |
+| ------ | ----------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
+| 1      | Aspirant login into the website              |  Home page should be opened                                                          | Home page is opened                                                                 | Pass                                   |
+| 2      | Click on account details               | Should able to click on account details                                                   | Could able to click on account details                                                         | Pass                                   |
+| 3      | Search button   | Should be able to click on search button from drop down  | Could be able to click on search button from the drop down   | Pass                                   |
+| 4      | Fill form                         | Should be able to fill form  from the search page                                         | Aspirant could able to fill the form from the search page                                        | Pass                                   |
+| 5      | Job card                        | Should able to view card as per the desired filter                         | Could be  able to view card as per the desired filter                       | Pass                                   |
+| 6      | Apply job                         | Should be able to apply the desired job                        |  Should be able to apply the desired job                       | Pass                                   |
+
 
 
 ## Error cases  
