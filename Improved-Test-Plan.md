@@ -41,8 +41,9 @@
 | 6      | Aspirant home page                 | After clicking , Aspirant should be able see Aspirant home page | After clicking , Aspirant could be able see Aspirant home page | Pass                                   |
 
 
-## Edge/special working cases  
-
+## Edge/special working cases
+  
+###Test Scenario : Employer job post 
 | Step # | Step Details                        | Expected Results                                                                      | Actual Results                                                                       | Pass / Fail / Not executed / Suspended |
 | ------ | ----------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
 | 1      | Employer login into the website              |  Home page should be opened                                                          | Home page is opened                                                                 | Pass                                   |
@@ -52,6 +53,7 @@
 | 5      | Post a job                       | Should able to click on post job                         | Could able to click on post job                        | Pass                                   |
 | 6      | Posted job                        | Should able to see posted job on home page after redirecting                         | Could able to see posted job on home page after redirecting                       | Pass                                   |
 
+###Test Scenario : Applying a job 
 | Step # | Step Details                        | Expected Results                                                                      | Actual Results                                                                       | Pass / Fail / Not executed / Suspended |
 | ------ | ----------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
 | 1      | Aspirant login into the website              |  Home page should be opened                                                          | Home page is opened                                                                 | Pass                                   |
@@ -63,4 +65,32 @@
 
 
 
-## Error cases  
+## Error cases
+
+### Test Scenario :Employer registration  
+| Step # | Step Details                        | Expected Results                                                                      | Actual Results                                                                       | Pass / Fail / Not executed / Suspended |
+| ------ | ----------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
+| 1      | Register page             | Register page should be opened                                                           | Register page is opened                                                                 | Pass                                   |
+| 2      | Selecting employer tab              | Employer login tab should be opened                                                   | Employer login tab is opened                                                         | Pass                                   |
+| 3      | Accessing the employer login fields | Employer should able to fill the respective fields | Employer could able to fill the respective fields | Pass                                   |
+| 4      | Sign up  | Employer should able to click on signup button  | Employer could able to click on signup button  | Pass                                   |
+| 5      | Error  | Employer should able to see error by saying user registered as he already registered with the mail id   | Employer could able to see error by saying user registered as he already registered with the mail id  | Pass                                   |
+
+### Test Scenario :Aspirant registration  
+| Step # | Step Details                        | Expected Results                                                                      | Actual Results                                                                       | Pass / Fail / Not executed / Suspended |
+| ------ | ----------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
+| 1      | Register page              | Register page should be opened                                                           | Register page is opened                                                                 | Pass                                   |
+| 2      | Selecting Aspirant tab              | Aspirant login tab should be opened                                                   | Aspirant login tab is opened                                                         | Pass                                   |
+| 3      | Accessing the Aspirant login fields | Aspirant should able to fill the respective fields | Aspirant could able to fill the respective fields | Pass                                   |
+| 4      | Sign up  | Aspirant should able to click on signup button  | Aspirant could able to click on signup button  | Pass                                   |
+| 5      | Error  | Aspirant should able to see error by saying user registered as he already registered with the mail id   | Aspirant could able to see error by saying user registered as he already registered with the mail id  | Pass                                   |
+
+### Test scenario : User registration with weak password
+| Step # | Step Details                        | Expected Results                                                                      | Actual Results                                                                       | Pass / Fail / Not executed / Suspended |
+| ------ | ----------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
+| 1      | Accessing website link              | Login page should be opened                                                           | Login page is opened                                                                 | Pass                                   |
+| 2      | Selecting respected  tab              | Selected register tab should be opened                                                   | Selected register tab is opened                                                         | Pass                                   |
+| 3      | Password |User should not able to register as character length is less than 6 | User could not able to registered as character length is less than 6| Pass                                   |
+
+  
+  
