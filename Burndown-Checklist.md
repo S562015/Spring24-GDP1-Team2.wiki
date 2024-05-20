@@ -15,8 +15,8 @@
     - Employer **MUST** be able to create job postings with clear job description. [TestCases](https://github.com/saisumanthkorada/GdpAutomate/blob/main/src/gdpTest/AutoTesting4.java)
 
 5. Job Search and Filters
-    - Application **MUST** provide comprehensive job search solution to the Aspirant and Aspirant search to the Employer, such that Aspirant **SHOULD**  be able to filter the jobs based on skills, Salary etc. and Employer **SHOULD** be able to search for Aspirants with matching profiles based on the job requirements.
-    - The Application **MUST** show the job suggestions to the Aspirants based on the search algorithm which uses multiple search criteria based on the preferences like Organization, Salary, Experience of Aspirant.
+    - Application **MUST** provide comprehensive job search solution to the Aspirant and Aspirant search to the Employer, such that Aspirant **SHOULD**  be able to filter the jobs based on skills, Salary etc. and Employer **SHOULD** be able to search for Aspirants with matching profiles based on the job requirements. [TestCases](https://github.com/saisumanthkorada/GdpAutomate/blob/main/src/gdpTest/AutoTesting3.java)
+    - The Application **MUST** show the job suggestions to the Aspirants based on the search algorithm which uses multiple search criteria based on the preferences like Organization, Salary, Experience of Aspirant. [TestCases](https://github.com/saisumanthkorada/GdpAutomate/blob/main/src/gdpTest/AutoTesting3.java)
     - Aspirant **MUST** be able to search and Apply for Jobs.  [TestCases](https://github.com/saisumanthkorada/GdpAutomate/blob/main/src/gdpTest/AutoTesting3.java)
 6. Application Submission
     - Application UI **MUST** have all the required filters for filtering the jobs by Aspirant. and Application **MUST** be able to capture personalized user preferences such as Salary preferences, Organization preferences etc. [TestCases](https://github.com/saisumanthkorada/GdpAutomate/blob/main/src/gdpTest/AutoTesting3.java)
