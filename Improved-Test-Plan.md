@@ -1,0 +1,45 @@
+# Improved Test Plan  
+
+## General working cases  
+
+### Test Scenario : Verify on entering valid userid and password, the employer can login  
+| Step # | Step Details                        | Expected Results                                                                      | Actual Results                                                                       | Pass / Fail / Not executed / Suspended |
+| ------ | ----------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
+| 1      | Accessing website link              | Login page should be opened                                                           | Login page is opened                                                                 | Pass                                   |
+| 2      | Selecting employer tab              | Employer login tab should be opened                                                   | Employer login tab is opened                                                         | Pass                                   |
+| 3      | Accessing the employer login fields | Employer should able to fill with their email and password in their respective fields | Employer could able to fill with their email and password in their respective fields | Pass                                   |
+| 4      | Login Button                        | Employer should able to click on login button                                         | Employer could able to click on login button                                         | Pass                                   |
+| 5      | Landing Page                        | After clicking employer should able to view employer home page                        | After clicking employer should able to view employer home page                       | Pass                                   |
+
+### Test Scenario : Verify on entering valid userid and password, the aspirant can login  
+| Step # | Step Details                        | Expected Results                                                                      | Actual Results                                                                       | Pass / Fail / Not executed / Suspended |
+| ------ | ----------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | -------------------------------------- |
+| 1      | Accessing website link              | Login page should be opened                                                           | Login page is opened                                                                 | Pass                                   |
+| 2      | Selecting Aspirant tab              | Aspirant login tab should be opened                                                   | Aspirant login tab is opened                                                         | Pass                                   |
+| 3      | Accessing the Aspirant login fields | Aspirant should able to fill with their email and password in their respective fields | Aspirant could able to fill with their email and password in their respective fields | Pass                                   |
+| 4      | Login Button                        | Aspirant should able to click on login button                                         | Aspirant could able to click on login button                                         | Pass                                   |
+| 5      | Landing Page                        | After clicking Aspirant should able to view Aspirant home page                        | After clicking Aspirant should able to view Aspirant home page                       | Pass                                   |
+
+### Test Scenario : Verify on employer registration  
+| Step # | Step Details                       | Expected Results                                                | Actual Results                                                 | Pass / Fail / Not executed / Suspended |
+| ------ | ---------------------------------- | --------------------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------- |
+| 1      | Accessing website link             | Website page should be visible                                  | Website page is visible                                        | Pass                                   |
+| 2      | Click on signup button             | Employer should be able to click on signup button               | Employer could able to click on signup button                  | Pass                                   |
+| 3      | Select employer tab                | Employer should able to see employer's registration from        | Employer could able to see employer's registration from        | Pass                                   |
+| 4      | Accesssing the registration fields | Employer should able to fill the registration form fields       | Employer should able to fill the registration form fields      | Pass                                   |
+| 5      | Click on register button           | Employer should able to click on register button                | Employer could able to click on register button                | Pass                                   |
+| 6      | Employer home page                 | After clicking , Employer should be able see employer home page | After clicking , Employer could be able see employer home page | Pass                                   |
+
+### Test Scenario : Verify on aspirant registration  
+| Step # | Step Details                       | Expected Results                                                | Actual Results                                                 | Pass / Fail / Not executed / Suspended |
+| ------ | ---------------------------------- | --------------------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------- |
+| 1      | Accessing website link             | Website page should be visible                                  | Website page is visible                                        | Pass                                   |
+| 2      | Click on signup button             | Aspirant should be able to click on signup button               | Aspirant could able to click on signup button                  | Pass                                   |
+| 3      | Select Aspirant tab                | Aspirant should able to see Aspirant's registration from        | Aspirant could able to see Aspirant's registration from        | Pass                                   |
+| 4      | Accesssing the registration fields | Aspirant should able to fill the registration form fields       | Aspirant should able to fill the registration form fields      | Pass                                   |
+| 5      | Click on register button           | Aspirant should able to click on register button                | Aspirant could able to click on register button                | Pass                                   |
+| 6      | Aspirant home page                 | After clicking , Aspirant should be able see Aspirant home page | After clicking , Aspirant could be able see Aspirant home page | Pass                                   |
+
+
+## Edge/special working cases  
+## Error cases  
