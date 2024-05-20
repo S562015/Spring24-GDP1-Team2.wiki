@@ -7,10 +7,10 @@ Interactions:
 
 Aspirant click on register button.
 System ask for personal information like email,  password, Name, Qualification, Education details etc.
-1.1 image
+![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/ScreenShots/1.1.png)
 System checks for any existing accounts with given email , if not find in the system it will create an account for the Aspirant.
 It also collects the Aspirant preferences like Expected salary, Preferred organizations etc.
-1.2 image
+![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/ScreenShots/1.2.png)
 Output:
 
 An account will be created for Aspirant in TalentHunt website.
@@ -26,7 +26,7 @@ Interactions:
 Employer click on register button.
 System ask for personal information like email,  password, Name etc.
 System checks for any existing accounts with given email or phone number, if not find in the system it will create an account for the Employer.
-1.3image
+![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/ScreenShots/1.3.png)
 It also collects the organization information if already not available in the system etc.
 Output:
 
@@ -38,7 +38,7 @@ Goal: As I have an account here, I would like to login into TalentHunt applicati
 Actors: Aspirant
 
 Interactions:
-![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/ScreenShots/1.1.png)
+
 System ask for Username and Password.
 It authenticates the user with Firebase.
 1.4image
