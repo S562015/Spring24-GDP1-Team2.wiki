@@ -9,7 +9,7 @@
 
 3. Database
     - Collections **MUST** be created for Aspirant, Organization, Employer, Jobs, Application.
-    - Database **MUST** be accessible to the application for CURD operations.  (***Completed but manually as it will be checked in MongoDB)
+    - Database **MUST** be accessible to the application for CURD operations.  ***(Completed but manually as it will be checked in MongoDB)
 
 
 
