@@ -1,4 +1,5 @@
-UC1: Aspirant Registration
+# User Documentation  
+## UC1: Aspirant Registration  
 Goal: As I am new here, I would like to create an account in TalentHunt Job search system.
 
 Actors: Aspirant
@@ -16,7 +17,7 @@ Output:
 An account will be created for Aspirant in TalentHunt website.
 personal information of Aspirant will be stored in database.
 
-UC2: Employer Registration
+## UC2: Employer Registration  
 Goal: As I am new here, I would like to create an account in TalentHunt Job search system and post the jobs.
 
 Actors: Employer
@@ -32,7 +33,8 @@ Output:
 
 An account will be created for Employer in TalentHunt website.
 personal information of Employer will be stored in database.
-UC3: Aspirant Login
+
+## UC3: Aspirant Login  
 Goal: As I have an account here, I would like to login into TalentHunt application as Aspirant.
 
 Actors: Aspirant
@@ -48,7 +50,8 @@ Successful authentication redirects the user to Aspirant home page.
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/1.5%20.png)
 Failure of Authentication results in message asking for correct Username/Password.
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/1.7.png)
-UC4: Employer Login
+
+## UC4: Employer Login  
 Goal: As I have an account here, I would like to login into TalentHunt application as Employer.
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/1.8.png)
 Actors: Employer
@@ -62,7 +65,8 @@ Output:
 Successful authentication redirects the user to Employer home page.
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/2.1.png)
 Failure of Authentication results in message asking for correct Username/Password.
-UC5: Creating a Job
+
+## UC5: Creating a Job  
 Goal: As an Employer, I would like to create a Job post in the system so that it is visible to Aspirants as an open position.
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/2.3.png)
 
@@ -77,7 +81,7 @@ Output:
 
 Creates a Job post in TalentHunt, and it is also visible for Aspirants.
 
-UC6: Search for Job (Aspirant)
+## UC6: Search for Job (Aspirant)  
 Goal: As an Aspirant, I would like to search for job posted by Employer.
 
 Actors: Aspirant
@@ -91,7 +95,8 @@ Output:
 Aspirant will be able to see all available and Recommended Jobs posted by Employers.
 Aspirant can filter the jobs as per his/her requirements.
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/2.6.png)
-UC7: Apply for Job (Aspirant)
+
+## UC7: Apply for Job (Aspirant)  
 Goal: As an Aspirant, I would like to Apply for job.
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/2.7.png)
 
@@ -105,7 +110,8 @@ Output:
 A job application will be created which can be visible to Employer.
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/2.8.png)
 An Aspirant can apply for any number of jobs.
-UC8: Filter and Shortlist the applications
+
+## UC8: Filter and Shortlist the applications  
 Goal: As an Employer, I would like to filter the Aspirants and Shortlist for next round of selection process.
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/3.2.png)
 
@@ -118,7 +124,8 @@ Employer will be given with filters for filter the Applicants
 Output:
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/3.2.png)
 Aspirants will be shortlisted for the Job by Employer.
-UC9: Track the applications(Aspirant)
+
+## UC9: Track the applications(Aspirant)  
 Goal: As an Aspirant, I would like to Track the Selected Application.
 
 Actors: Aspirant
@@ -130,7 +137,8 @@ Output:
 
 ![](https://github.com/S562015/Spring24-GDP1-Team2/blob/main/Final_Submission/demo/sc2/2.9.png)
 Aspirants can see the status of any application from all applied applications.
-UC10: Upload the Resume(Aspirant)
+
+## UC10: Upload the Resume(Aspirant)  
 Goal: As an Aspirant, I would like to upload my resume in my profile for showcasing my skills and present my self.
 
 Actors: Aspirant
